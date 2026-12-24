@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10101c">
+<title>SIMULATION1000</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="logo">🎮 SIMULATION<span>1000</span></div>
+  <button id="avatarButton">👤</button>
+</header>
+
+<section class="hero">
+  <span class="tag">100% OFFLINE</span>
+  <h1>1000 juegos.<br><span>Infinitas experiencias.</span></h1>
+  <p>Simulación y diversión satisfactoria.</p>
+  <input id="search" placeholder="🔎 Buscar juegos...">
+</section>
+
+<section class="profile">
+  <div id="avatar" class="avatar">😎</div>
+  <div>
+    <h3>Mi jugador</h3>
+    <p>Nivel <b id="level">1</b> · 🪙 <b id="coins">0</b></p>
+    <small id="xp">0 XP</small>
+  </div>
+</section>
+
+<main>
+<h2>Explorar juegos</h2>
+<nav id="categories"></nav>
+<div class="toolbar">
+<button id="allBtn">🎮 Todos</button>
+<button id="favBtn">❤️ Favoritos</button>
+</div>
+<div id="gameGrid" class="game-grid"></div>
+</main>
+
+<div id="gameScreen" class="game-screen hidden">
+  <header>
+    <button id="backButton">⬅ VOLVER</button>
+    <b id="gameTitle">Juego</b>
+    <button id="pauseButton">Ⅱ</button>
+  </header>
+  <div id="gameArea"></div>
+</div>
+
+<footer>SIMULATION1000 · OFFLINE GAMING</footer>
+
+<script src="js/storage.js"></script>
+<script src="js/games.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
